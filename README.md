@@ -23,7 +23,7 @@ A console program that simulates a store invoice. The user enters the quantity a
 ## 📸 Screenshots
 ![Screenshot 1](images/screenshot1.png)
 ![Screenshot 2](images/screenshot2.png)
-![Screenshot 3](images/screenshot3.png)hot.png)
+![Screenshot 3](images/screenshot3.png)
 
 ## ▶️ How to Run
 ```bash
